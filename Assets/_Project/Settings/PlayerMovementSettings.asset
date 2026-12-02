@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 303f897fe45735d4e83a81749fa76466, type: 3}
+  m_Name: PlayerMovementSettings
+  m_EditorClassIdentifier: Mario.Data::Mario.Data.PlayerMovementSettings
+  walkMaxSpeed: 6
+  runMaxSpeed: 10
+  groundAcceleration: 40
+  groundDeceleration: 50
+  airAccelerationRatio: 0.6
+  maxJumpHeight: 4
+  minJumpHeight: 1.5
+  timeToApex: 0.4
+  maxFallSpeed: 20
+  coyoteTime: 0.1
+  jumpBufferTime: 0.1
+  cameraLookAheadRatio: 0.3
+  cameraFollowSpeed: 8

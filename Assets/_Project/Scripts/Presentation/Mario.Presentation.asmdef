@@ -1,0 +1,17 @@
+{
+    "name": "Mario.Presentation",
+    "rootNamespace": "Mario.Presentation",
+    "references": [
+        "Mario.Data",
+        "Mario.Gameplay"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
